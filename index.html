@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Task 3 – Responsive Quiz + Weather (India)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Advanced Styling & JavaScript — Task 3</h1>
+    <p>Responsive layout • Interactive Quiz • Weather API (India)</p>
+  </header>
+
+  <main class="container">
+    <!-- QUIZ -->
+    <section class="card" id="quiz-card">
+      <header><h2>Interactive Random Quiz</h2></header>
+      <div class="content">
+        <div id="quiz">
+          <div id="qtext" class="q"></div>
+          <div class="options" id="opts"></div>
+
+          <div class="row">
+            <button id="nextBtn" class="pill primary">Next</button>
+            <button id="restartBtn" class="pill secondary">Restart</button>
+            <span class="pill score" id="scoreBox">Score: 0</span>
+            <span class="pill" id="progress">Q 1 / 1</span>
+          </div>
+          <p class="wmuted" style="margin-top:10px">Questions & options are shuffled every refresh.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEATHER -->
+    <section class="card" id="weather-card">
+      <header><h2>Weather — Major Indian Cities</h2></header>
+      <div class="content">
+        <div class="weather-controls">
+          <label for="citySelect" class="wmuted">Select city</label>
+          <select id="citySelect"></select>
+          <button class="pill primary" id="addCityBtn">Show</button>
+          <button class="pill secondary" id="clearBtn">Clear</button>
+        </div>
+        <div class="wmuted" style="margin-top:6px">
+          Shows temperature (°C), wind (m/s), humidity (%), and rain (mm – if available).
+        </div>
+        <div id="weatherGrid" class="weather-grid" style="margin-top:14px"></div>
+        <div id="weatherNote" class="wmuted" style="margin-top:10px; display:none;"></div>
+      </div>
+    </section>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>

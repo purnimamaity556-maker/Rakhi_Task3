@@ -1,0 +1,64 @@
+:root{
+    --bg:#0f172a; --card:#111827; --muted:#94a3b8; --accent:#22d3ee; --good:#22c55e; --bad:#ef4444;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial;
+    background:linear-gradient(135deg,#0b1224,#0f172a); color:#e5e7eb;
+  }
+  header{padding:22px 16px; text-align:center; border-bottom:1px solid #1f2937}
+  header h1{margin:0; font-size:clamp(22px,4vw,34px)}
+  header p{margin:6px 0 0; color:var(--muted); font-size:14px}
+
+  .container{
+    max-width:1100px; margin:24px auto; padding:0 16px;
+    display:grid; grid-template-columns: 1fr 1fr; gap:18px;
+  }
+  .card{
+    background:rgba(17,24,39,.7); border:1px solid #1f2937; border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.35); overflow:hidden;
+  }
+  .card header{border:0; text-align:left; padding:16px 18px; background:rgba(255,255,255,.02)}
+  .card header h2{margin:0; font-size:18px}
+  .content{padding:18px}
+
+  /* Quiz */
+  .q{font-weight:600; margin:8px 0 14px; line-height:1.35}
+  .options{display:grid; gap:10px}
+  .btn{
+    border:1px solid #1f2937; background:#0b1324; color:#e5e7eb;
+    padding:12px 14px; border-radius:12px; cursor:pointer; text-align:left;
+    transition:transform .04s ease, background .2s ease, border-color .2s ease;
+  }
+  .btn:hover{background:#0f1b35}
+  .btn[disabled]{opacity:.65; cursor:not-allowed}
+  .btn.good{outline:2px solid var(--good); border-color:#14532d}
+  .btn.bad{outline:2px solid var(--bad); border-color:#4c0519}
+  .row{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:14px}
+  .pill{padding:8px 10px; border-radius:999px; background:#0b1324; border:1px solid #1f2937; font-size:13px}
+  .primary{background:var(--accent); color:#0b1224; border:0}
+  .secondary{background:#00ff0d; border:1px solid #1f2937}
+  .score{font-weight:700}
+
+  /* Weather */
+  .weather-controls{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+  select, input{
+    background:#0b1324; color:#e5e7eb; border:1px solid #1f2937; border-radius:10px; padding:10px;
+  }
+  .weather-grid{display:grid; gap:12px; grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wcard{border:1px solid #1f2937; background:#0b1324; border-radius:14px; padding:14px}
+  .wtitle{display:flex; justify-content:space-between; gap:8px; font-weight:600}
+  .wmuted{color:var(--muted); font-size:13px}
+  .big{font-size:28px; font-weight:800; margin:8px 0}
+  .stat{display:flex; justify-content:space-between; font-size:14px; margin-top:8px}
+  .rain{color:#67e8f9}
+
+  /* Responsive */
+  @media (max-width: 900px){
+    .container{grid-template-columns:1fr}
+  }
+  @media (max-width: 480px){
+    .weather-grid{grid-template-columns:1fr}
+    .btn{font-size:14px}
+    .big{font-size:24px}
+  }
